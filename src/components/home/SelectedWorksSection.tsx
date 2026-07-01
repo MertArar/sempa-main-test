@@ -6,7 +6,7 @@ import { gsap, useGSAP } from "@/lib/gsap";
 
 const selectedWorks = [
   {
-    image: "/img1.jpg",
+    image: "/img2.jpg",
     title: "MyWorker AI",
     description:
       "AI platform simplifying hiring, management, and workforce scaling.",
