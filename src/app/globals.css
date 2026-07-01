@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+html {
+  background: #050505;
+}
+
+body {
+  overflow-x: hidden;
+  background: #050505;
+}
+
+.impact-marquee-section {
+  isolation: isolate;
+}
+
+.impact-transition-stripe {
+  will-change: transform;
+  backface-visibility: hidden;
+  transform-origin: bottom center;
+}
+
+.impact-next-section {
+  position: relative;
+  z-index: 1;
+  margin-top: -1px;
+  background: #f4f1ea;
+  color: #050505;
+}
