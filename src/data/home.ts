@@ -1,8 +1,8 @@
 export const navItems = [
-  { label: "Work", href: "#work" },
-  { label: "Services", href: "#services" },
-  { label: "Stories", href: "#stories" },
-  { label: "Contact", href: "#contact" },
+  { label: "Element-1", href: "#work" },
+  { label: "Element-2", href: "#services" },
+  { label: "Element-3", href: "#stories" },
+  { label: "Element-4", href: "#contact" },
 ];
 
 export const facts = [
